@@ -4,9 +4,9 @@ kind: Kustomization
 namespace: a-fit
 
 resources:
-  - ../../base
+- ../../base
 
 images:
-  - name: amromohmmad/a_fit_backend
-    newTag: v1.0.0
-
+- name: amromohmmad/a_fit_backend
+  newName: amromohmmad/a_fit_backend
+  newTag: v2.0.0
