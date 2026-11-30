@@ -4,17 +4,18 @@ kind: Kustomization
 namespace: a-fit-dev
 
 resources:
-  - ../../base
+- ../../base
 
 images:
-  - name: amromohmmad/a_fit_backend
-    newTag: v0.1.0
+- name: amromohmmad/a_fit_backend
+  newName: amromohmmad/a_fit_backend
+  newTag: v1.4.0
 
 patches:
-  - target:
-      kind: Ingress
-      name: a-fit-ingress 
-    patch: |-
-      - op: replace
-        path: /spec/rules/0/host
-        value: a-fitness-dev.duckdns.org
+- patch: |-
+    - op: replace
+      path: /spec/rules/0/host
+      value: a-fitness-dev.duckdns.org
+  target:
+    kind: Ingress
+    name: a-fit-ingress
