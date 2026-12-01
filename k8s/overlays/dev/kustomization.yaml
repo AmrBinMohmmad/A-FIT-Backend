@@ -9,7 +9,7 @@ resources:
 images:
 - name: amromohmmad/a_fit_backend
   newName: amromohmmad/a_fit_backend
-  newTag: v1.4.0
+  newTag: dev
 
 patches:
 - patch: |-
