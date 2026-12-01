@@ -9,4 +9,4 @@ resources:
 images:
 - name: amromohmmad/a_fit_backend
   newName: amromohmmad/a_fit_backend
-  newTag: v3.0.0
+  newTag: v4.0.0
